@@ -1,0 +1,11 @@
+{
+  "project": "ViralCast",
+  "phase": "0-mvp",
+  "steps": [
+    { "step": 0, "name": "project-setup", "status": "pending" },
+    { "step": 1, "name": "youtube-client", "status": "pending" },
+    { "step": 2, "name": "openai-client", "status": "pending" },
+    { "step": 3, "name": "analyze-api", "status": "pending" },
+    { "step": 4, "name": "ui", "status": "pending" }
+  ]
+}

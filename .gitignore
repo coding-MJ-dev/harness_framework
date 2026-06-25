@@ -3,7 +3,22 @@ node_modules/
 out/
 next-env.d.ts
 tsconfig.tsbuildinfo
+coverage/
+
+# logs
+*.log
+npm-debug.log*
+
+# os / editor
+.DS_Store
+
+# deploy
+.vercel
 
 # phase execution outputs
 phases/**/phase*-output.json
 phases/**/step*-output.json
+
+# env (실제 키). 예시 파일만 추적
+.env*
+!.env.example
